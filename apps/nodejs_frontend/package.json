@@ -1,0 +1,23 @@
+{
+  "name": "embrace-poc-nodejs-frontend",
+  "version": "1.0.0",
+  "description": "Node.js frontend with OpenTelemetry instrumentation for Embrace POC",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@opentelemetry/sdk-trace-node": "^1.25.0",
+    "@opentelemetry/resources": "^1.25.0",
+    "@opentelemetry/sdk-trace-base": "^1.25.0",
+    "@opentelemetry/exporter-trace-otlp-grpc": "^0.52.0",
+    "@opentelemetry/instrumentation": "^0.52.0",
+    "@opentelemetry/instrumentation-http": "^0.52.0",
+    "@opentelemetry/instrumentation-express": "^0.41.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
